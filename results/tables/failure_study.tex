@@ -1,0 +1,15 @@
+\begin{table}[ht]
+\centering
+\caption{Temporal undersampling and noise failure study for NLS DMD.}
+\label{tab:failure-study}
+\begin{tabular}{lllllll}
+\hline
+case & M & rank & max\_abs\_mu & outside\_unit & training\_error & prediction\_horizon \\
+\hline
+M=16 & 16 & 15 & 1.02314 & 1 & 2.168422e-09 & 0.5 \\
+M=21 & 21 & 20 & 1 & 0 & 1.052632e-09 & 0.5 \\
+M=31 & 31 & 30 & 1.03193 & 7 & 1.402189e-09 & 31.5 \\
+M=41 & 41 & 40 & 1.00518 & 2 & 5.220720e-10 & 100 \\
+\hline
+\end{tabular}
+\end{table}

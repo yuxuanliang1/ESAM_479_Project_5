@@ -1,0 +1,2 @@
+rank,dt,train_snapshots,training_error,all_error,prediction_horizon,max_abs_mu,outside_unit
+21,0.2,100,7.682938e-04,7.752123e-04,30,1.00001,0

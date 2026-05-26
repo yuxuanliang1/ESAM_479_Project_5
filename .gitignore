@@ -1,0 +1,21 @@
+# Python caches and local environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Matplotlib/cache artifacts
+results/matplotlib/
+
+# Large raw data files are not committed to GitHub.
+# Place them locally or under data/raw when running experiments.
+Vorticity.mat
+Vorticity.txt
+data/raw/*
+!data/raw/.gitkeep
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
