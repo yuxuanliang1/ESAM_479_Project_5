@@ -7,10 +7,8 @@ venv/
 # Matplotlib/cache artifacts
 results/matplotlib/
 
-# Large raw data files are not committed to GitHub.
-# Place them locally or under data/raw when running experiments.
-Vorticity.mat
-Vorticity.txt
+# Data files under data/raw are local-only by default.
+# Vorticity files in the repository root are tracked with Git LFS.
 data/raw/*
 !data/raw/.gitkeep
 
